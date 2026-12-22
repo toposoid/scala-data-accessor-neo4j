@@ -5,9 +5,9 @@ The main implementation of this project is the neo4j driver Wrapper.
 [![Unit Test Action](https://github.com/toposoid/scala-data-accessor-neo4j/actions/workflows/action.yml/badge.svg)](https://github.com/toposoid/scala-data-accessor-neo4j/actions/workflows/action.yml)
 
 ## Requirements
-Scala version 2.13.x,   
-Sbt version 1.9.0.
-Neo4j version 4.x
+- Scala version 3.3.6
+- Sbt version 1.9.0.
+- Neo4j version 4.4
 
 ## Setup
 Set application.conf in follows
