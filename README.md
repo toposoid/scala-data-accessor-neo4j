@@ -2,7 +2,7 @@
 This is a common library used by Linked Ideal LLC. in Scala projects.
 The main implementation of this project is the neo4j driver Wrapper.
 
-[![Unit Test Action](https://github.com/toposoid/scala-data-accessor-neo4j/actions/workflows/action.yml/badge.svg)](https://github.com/toposoid/scala-data-accessor-neo4j/actions/workflows/action.yml)
+[![Build](https://github.com/toposoid/scala-data-accessor-neo4j/actions/workflows/action-main.yml/badge.svg)](https://github.com/toposoid/scala-data-accessor-neo4j/actions/workflows/action-main.yml)
 
 ## Requirements
 - Scala version 3.3.6
