@@ -10,17 +10,17 @@ env:
   PJ_ACTOR: toposoid
   PJ_REPO: scala-data-accessor-neo4j
   PJ_BRANCH: feature
-  PJ_VERSION: 0.7-SNAPSHOT
+  PJ_VERSION: 0.7
 jobs:
-  unit-test_scala-data-accessor-neo4j-amd64:    
+  unit-test_scala-data-accessor-neo4j-amd64:
     uses: ./.github/workflows/action-amd64.yml
     with:
       PJ_BRANCH: feature
-      PJ_VERSION: 0.7-SNAPSHOT
-    secrets: inherit  
+      PJ_VERSION: 0.7
+    secrets: inherit
   unit-test_scala-data-accessor-neo4j-arm64:
     uses: ./.github/workflows/action-arm64.yml
     with:
       PJ_BRANCH: feature
-      PJ_VERSION: 0.7-SNAPSHOT 
-    secrets: inherit      
+      PJ_VERSION: 0.7
+    secrets: inherit
